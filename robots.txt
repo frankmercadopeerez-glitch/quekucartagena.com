@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quekucartagena.com/sitemap.xml
+Sitemap: https://www.quekucartagena.com/sitemap.xml

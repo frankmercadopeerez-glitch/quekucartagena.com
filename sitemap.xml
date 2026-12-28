@@ -1,62 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://quekucartagena.com/</loc>
+    <loc>https://www.quekucartagena.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/about.html</loc>
+    <loc>https://www.quekucartagena.com/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/experiences.html</loc>
+    <loc>https://www.quekucartagena.com/experiences.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/fleet.html</loc>
+    <loc>https://www.quekucartagena.com/fleet.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/policies.html</loc>
+    <loc>https://www.quekucartagena.com/policies.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/</loc>
+    <loc>https://www.quekucartagena.com/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/atardeceres-magicos/</loc>
+    <loc>https://www.quekucartagena.com/blog/atardeceres-magicos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/cocinas-del-caribe/</loc>
+    <loc>https://www.quekucartagena.com/blog/cocinas-del-caribe/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/gastronomia-cartagena/</loc>
+    <loc>https://www.quekucartagena.com/blog/gastronomia-cartagena/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/historia-nombre-cartagena/</loc>
+    <loc>https://www.quekucartagena.com/blog/historia-nombre-cartagena/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/identificar-lancha-pirata/</loc>
+    <loc>https://www.quekucartagena.com/blog/identificar-lancha-pirata/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://quekucartagena.com/blog/mejores-islas-rosario/</loc>
+    <loc>https://www.quekucartagena.com/blog/mejores-islas-rosario/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.quekucartagena.com/blog/seguridad-cartagena/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
